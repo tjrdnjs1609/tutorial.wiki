@@ -47,4 +47,10 @@ header3 의 약자로 3번째로 큰 제목이다.
 ### 이미지
 마크 다운 이미지 구문은 링크 구문과 매우 유사합니다. 본질적으로 느낌표 (!)가 앞에 오는 동일한 구문입니다. 예를 들어, 대체 텍스트 My Unicorn을 사용하여 https://github.com/unicorn.png의 이미지에 연결하려면! [My Unicorn] (https://github.com/unicorn.png ).
 
+###
+실제 url 을 표시할려면 <and>를 사용해라
+
+### 
+특수문자를 사용하고싶다면 역슬래쉬와 함께써라 \***
+
 
